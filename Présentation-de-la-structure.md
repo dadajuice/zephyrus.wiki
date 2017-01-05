@@ -6,7 +6,7 @@ Zephyrus est conçu pour garder une structure très simple et sémantique. Le r�
 * `/vendor` généré par [Composer](http://getcomposer.org), contient toutes les dépendances du projet.
 
 ##/app
-Sans nul doute le cœur de votre application, ce répertoire se divise lui-même en trois répertoires obligatoires (et un répertoire optionnel) : *controllers*, *models* et *views*. Représentant, respectivement, chaque composante de l’architecture MVC. Il est également possible d’ajouter un répertoire /routes sous /app pour gérer du routage sans nécessairement utiliser un contrôleur.
+Sans nul doute le cœur de votre application, ce répertoire se divise lui-même en trois répertoires obligatoires (et un répertoire optionnel) : `/controllers`, `/models` et `/views`. Représentant, respectivement, chaque composante de l’architecture MVC. Il est également possible d’ajouter un répertoire /routes sous /app pour gérer du routage sans nécessairement utiliser un contrôleur.
 
 Ce répertoire contient également des fichiers qui permettent de gérer la sécurité de l’application soit : `acl.php` qui définit les autorisations, `security.php` qui définit les en-têtes (comme le CSP) et les fichiers `handlers_*.php` qui définissent la gestion des erreurs.
 
