@@ -1,5 +1,3 @@
-#Installation
-
 ##Prérequis
 Zephyrus nécessite **PHP 7** et, présentement, supporte uniquement **Apache** comme serveur web. Pour utiliser le framework sur un autre type de serveur web, il est nécessaire d’adapter les fichiers .htaccess). Le gestionnaire de dépendance [Composer](getcomposer.org) est également requis.
 
