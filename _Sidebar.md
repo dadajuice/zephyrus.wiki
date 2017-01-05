@@ -1,13 +1,13 @@
 # Mise en route
 * [Installation](Installation)
 * [Présentation de la structure](Présentation-de-la-structure)
-* [Configurations]()
+* Configurations
 
 # Routage
 * Par contrôleurs
 * Par route
 
-# Courtier d'accès à la base de données
+# Base de données
 * SelectUnique
 * SelectAll
 * Query
