@@ -1,6 +1,7 @@
 # Mise en route
 * [Installation]()
-* [Présentation de la configuration]()
+* [Présentation de la structure]()
+* [Configurations]()
 
 # Routage
 * Par contrôleurs
