@@ -1,5 +1,5 @@
 ## Prérequis
-Zephyrus nécessite **PHP 7** et, présentement, supporte uniquement **Apache** comme serveur web. Pour utiliser le framework sur un autre type de serveur web, il est nécessaire d’adapter les fichiers .htaccess). Le gestionnaire de dépendance [Composer](getcomposer.org) est également requis.
+Zephyrus nécessite **PHP 7.1** et, présentement, supporte uniquement **Apache** comme serveur web. Pour utiliser le framework sur un autre type de serveur web, il est nécessaire d’adapter les fichiers .htaccess. Le gestionnaire de dépendance [Composer](getcomposer.org) est également requis.
 
 ### Installation globale de Composer
 ```
@@ -24,8 +24,8 @@ $ composer create-project zephyrus/framework nom_projet
 ```
 $ mkdir nom_projet
 $ cd nom_projet
-$ wget https://github.com/dadajuice/zephyrus-framework/archive/v0.8.tar.gz
-$ tar -xvf v0.8.tar.gz --strip 1
+$ wget https://github.com/dadajuice/zephyrus-framework/archive/v[version à installer].tar.gz
+$ tar -xvf v[version à installer].tar.gz --strip 1
 $ composer install
 ```
 
