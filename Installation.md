@@ -11,6 +11,19 @@ $ mv composer.phar /usr/local/bin/composer
 
 Pour d'autres options d'installation, référez-vous à la [documentation officielle](https://getcomposer.org/download/) de Composer.
 
+### Dépendance Apache
+Zephyrus utilise le module `mod_rewrite` de Apache, pour l'activer lancer la commande suivante: 
+```
+$ a2enmod rewrite
+```
+
+### Dépendance PHP
+Assurez-vous d'avoir tous les modules suivants dans votre installation de PHP
+```
+$ apt-get -y install libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-json php7.1-gd php7.1-mcrypt php7.1-msgpack php7.1-memcached php7.1-intl php7.1-sqlite3 php7.1-gmp php7.1-geoip php7.1-mbstring php7.1-xml php7.1-zip
+```
+
+
 ## Installation de Zephyrus
 La structure initiale inclut plusieurs exemples documentés pour faciliter les premiers pas.
 
