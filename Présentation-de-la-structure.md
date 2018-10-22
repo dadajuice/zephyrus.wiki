@@ -11,14 +11,16 @@ Sans nul doute le cœur de votre application, ce répertoire se divise lui-même
 Ce répertoire contient également des fichiers qui permettent de gérer la sécurité de l’application soit : `acl.php` qui définit les autorisations, `security.php` qui définit les en-têtes (comme le CSP) et les fichiers `handlers_*.php` qui définissent la gestion des erreurs.
 
 ## /logs
-Ce répertoire se compose de trois fichiers qui contiennent les journaux de l’application : `errors.log`, `security.log` et `verbose.log`. Le dernier fichier, verbose.log, est sommairement utilisé pour du débogage lors du développement. Les deux autres journaux se remplissent selon les évènements qui surviennent dans l’application. Lorsqu’une erreur est détectée, elle est automatiquement ajoutée dans le fichier errors.log. security.log est utilisé pour isoler les alertes reliées uniquement à la sécurité.
+Ce répertoire est optionnel et par défaut non existant lors de la création d'un projet Zephyrus. Si ce répertoire est présent, un fichier error.log sera créé et rempli lorsque des erreurs surviennent au sein du projet évitant ainsi d'aller dans les journaux de Apache pour visualiser des erreurs rapidement.
 
 ## /public
-Il s’agit du répertoire racine du projet accessible publiquement (front-end). Ce répertoire contient un fichier index.php et un fichier .htaccess qui ne doivent pas être modifié, ces fichiers s’assurent que le système de routes prend le relais pour rediriger le trafic au sein des contrôleurs.
+Il s’agit du répertoire racine du projet accessible publiquement. Ce répertoire contient un fichier index.php et un fichier .htaccess qui ne doivent pas être modifié, ces fichiers s’assurent que le système de routes prend le relais pour rediriger le trafic au sein des contrôleurs.
 
-Ce répertoire contient également trois répertoires importants qui constituent le *front-end* de l’application, soit les répertoires `/javascripts`, `/stylesheets` et `/assets`. Il est recommandé d’ajouter un répertoire /vendor au sein de /javascripts et /stylesheets pour les modules externes. 
+Ce répertoire contient également trois répertoires importants qui constituent les dépendances *front-end* de l’application, soit les répertoires `/javascripts`, `/stylesheets` et `/assets`. Il est recommandé d’ajouter un répertoire /vendor au sein de /javascripts et /stylesheets pour les modules externes. 
 
-Le répertoire /assets contient tous les fichiers qui doivent être référé dans le code *front-end* (images, document PDF, vidéos, fichiers audios, etc.). Seuls ces trois répertoires sont autorisés comme référencement public pour forcer une certaine uniformité et une sécurité. Tout ce qui se trouve hors de ces répertoires n’est pas accessible directement.
+Le répertoire `/assets` contient tous les fichiers qui doivent être référé dans le code *front-end* (images, document PDF, vidéos, fichiers audios, etc.). Seuls ces trois répertoires sont autorisés comme référencement public pour forcer une certaine uniformité et une sécurité. Tout ce qui se trouve hors de ces répertoires n’est pas accessible directement.
+
+La racine du répertoire `/public` peut également contenir un fichier `robots.txt`, `sitemap.xml` et `favicon.ico` qui sont par défaut autorisés. Pour permettre d'autres fichiers ou répertoires personnalisés, modifiez le fichier `.htaccess` en conséquence.
 
 ## Fichiers de configuration
 Le répertoire racine du projet contient également les configurations globales dans le fichier `config.ini` facile à lire et modifié ainsi que le fichier `.htaccess` qui contient des paramètres en lien avec le serveur Web. On y retrouve notamment, la limite des téléversements.
